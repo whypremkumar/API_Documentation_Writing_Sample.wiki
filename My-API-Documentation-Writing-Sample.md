@@ -95,28 +95,28 @@ Responses will return standard codes:
 
 Response Code `200: OK`
 
-{
-    "object": "balance",
-    "available": [
-        {
-            "amount": 0,
-            "currency": "inr",
-            "source_types": {
-                "card": 0
-            }
-        }
-    ],
-    "livemode": false,
-    "pending": [
-        {
-            "amount": 0,
-            "currency": "inr",
-            "source_types": {
-                "card": 0
-            }
-        }
-    ]
-}
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "inr",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "inr",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
 
 
 
